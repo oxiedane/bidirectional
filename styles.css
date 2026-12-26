@@ -4,21 +4,29 @@ body{
 
 svg{
     background-color: greenyellow;
+    height: 100vh;
+    width: auto;
+    box-sizing: border-box;
+}
+
+/* Applies styles only when the viewport width is 768px or wider */
+@media screen and (max-width: 768px) {
+  svg{
     box-sizing: border-box;
     width: 100vw;
     overflow-x: hidden;
-    
+    height: 120vw;
+    }
 }
-
 .header{
     color:rgb(255, 255, 255);
 
     text-shadow: 3px 3px 0px #000000;
-    font-size: 2rem;
+    font-size: 3rem;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
     transition: color 0.3s ease;
     transition: text-shadow 0.3s ease;
-    cursor:help;
+    cursor:vertical-text
 }
 
 .header:hover{
