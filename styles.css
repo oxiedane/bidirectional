@@ -26,6 +26,11 @@ svg{
     text-shadow: 2px 2px 0px white;
 }
 
+
+.left-1 circle:hover{
+    cursor:pointer;
+}
+
 .left-1 circle{
     transform-box: fill-box;
     transform-origin: center;
