@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-miterlimit:1.5" viewBox="0 0 5334 3000">
+  <g>
+    <circle cx="3368.3" cy="719.8" r="672.4" style="fill:#606060"/>
+    <circle cx="3368.3" cy="719.8" r="553.1" style="fill:#ebebeb"/>
+    <circle cx="3368.3" cy="719.8" r="394.8" style="fill:#a4a4a4"/>
+  </g>
+  <g>
+    <circle cx="3788.5" cy="1220" r="521.6" style="fill:#404040"/>
+    <circle cx="3788.5" cy="1220" r="429" style="fill:#a4a4a4"/>
+    <circle cx="3788.5" cy="1220" r="386.5" style="fill:#6e6e6e"/>
+    <circle cx="3788.5" cy="1220" r="275" style="fill:#fff"/>
+  </g>
+  <g>
+    <circle cx="3422.4" cy="1320.4" r="295" style="fill:#a4a4a4"/>
+    <circle cx="3422.4" cy="1320.4" r="242.6" style="fill:#ddd"/>
+    <circle cx="3422.4" cy="1320.4" r="155.5" style="fill:#a4a4a4"/>
+  </g>
+  <g>
+    <path d="m2345 705 169 170L789 2600l-169-170z" style="fill:#a4a4a4"/>
+    <path d="m3159 1521-169 169-816-815 170-170z" style="fill:#a4a4a4"/>
+    <path d="m3600 741 170 169-780 780-170-169z" style="fill:#a4a4a4"/>
+    <path d="m3330 767-144 144V467h444l-145 144 422 422 145-144v444h-445l145-144z" style="fill:#404040;stroke:#a4a4a4;stroke-width:23.96px"/>
+    <path d="m3620 761 129 129-762 763-129-130z" style="fill:#404040"/>
+    <path d="m3120 1518-133 133-618-617 134-134z" style="fill:url(#a)"/>
+  </g>
+  <g>
+    <circle cx="1553.8" cy="1975.4" r="758.8" style="fill:#606060"/>
+    <circle cx="1553.8" cy="1975.4" r="624.1" style="fill:#ebebeb"/>
+    <circle cx="1553.8" cy="1975.4" r="445.5" style="fill:#a4a4a4"/>
+  </g>
+  <g>
+    <circle cx="2177.9" cy="1705.1" r="450.6" style="fill:#404040"/>
+    <circle cx="2177.9" cy="1705.1" r="370.6" style="fill:#9f9f9f"/>
+    <circle cx="2177.9" cy="1705.1" r="333.9" style="fill:#6e6e6e"/>
+    <circle cx="2177.9" cy="1705.1" r="237.5" style="fill:#fff"/>
+  </g>
+  <g>
+    <circle cx="2040.1" cy="2543.1" r="295.7" style="fill:#989898"/>
+    <circle cx="2040.1" cy="2543.1" r="243.2" style="fill:#ddd"/>
+    <circle cx="2040.1" cy="2543.1" r="155.9" style="fill:#8c8c8c"/>
+  </g>
+  <g>
+    <circle cx="1776.7" cy="2651.2" r="230.3" style="fill:#989898"/>
+    <circle cx="1776.7" cy="2651.2" r="189.4" style="fill:#ddd"/>
+    <circle cx="1776.7" cy="2651.2" r="121.4" style="fill:#8c8c8c"/>
+  </g>
+  <defs>
+    <linearGradient id="a" x1="0" x2="1" y1="0" y2="0" gradientTransform="rotate(45 -11 3508)scale(643 622)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" style="stop-color:#a4a4a4;stop-opacity:1"/>
+      <stop offset="1" style="stop-color:#404040;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+</svg>
